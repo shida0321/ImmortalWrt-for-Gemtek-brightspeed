@@ -1,8 +1,5 @@
-From: naoki66 <naoki66@qq.com>
-Subject: [PATCH] ttyd: read source patches from the main repository
-
----
 diff --git a/utils/ttyd/Makefile b/utils/ttyd/Makefile
+index df2d297..243e456 100644
 --- a/utils/ttyd/Makefile
 +++ b/utils/ttyd/Makefile
 @@ -7,6 +7,10 @@
@@ -15,4 +12,4 @@ diff --git a/utils/ttyd/Makefile b/utils/ttyd/Makefile
 +
  PKG_NAME:=ttyd
  PKG_VERSION:=1.7.7
- PKG_RELEASE:=1
+ PKG_RELEASE:=2
