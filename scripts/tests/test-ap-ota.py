@@ -18,6 +18,10 @@ def feed_source(path):
         ], text=True)
     return (pathlib.Path(sys.argv[1]) / path).read_text(encoding='utf-8')
 
+if not (pathlib.Path(sys.argv[1]) / BACKEND).exists():
+    print('skip: private OTA feed backend absent; skipping AP OTA isolation test')
+    sys.exit(0)
+
 source = feed_source(BACKEND)
 with tempfile.TemporaryDirectory(prefix='ap-ota-test-') as directory:
     work = pathlib.Path(directory)
